@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/chart-dark.svg">
-  <img src="assets/chart-light.svg" width="100%" alt="Sazzad. A star chart where every star is one of my public repos: 25 Android projects from 2021 in the shape of the Android robot, then single stars for PHP in 2022 and Python in 2024, and Sekai in 2026 as a planet.">
+  <img src="assets/chart-light.svg" width="100%" alt="Sazzad. A star chart where every star is a project I made: 25 Android apps from 2021 in the shape of the Android robot, a Python project from 2024, and Sekai in 2026 as a planet.">
 </picture>
 
 I'm Sazzad. I started with 25 small Android apps in 2021. These days I'm building **[Sekai](https://dastranger06.github.io/plainworld/)**, a site that explains the news in plain English and pairs it with [beginner guides](https://dastranger06.github.io/plainworld/basics/) to the ideas underneath. The name is Japanese for "world". The repo is still called [plainworld](https://github.com/DaStranger06/plainworld).
@@ -21,8 +21,9 @@ Claude does much of the writing and coding there, under rules kept in the repo, 
 
 ### Earlier stars
 
-- **[Covid-Tracker-app](https://github.com/DaStranger06/Covid-Tracker-app)**: Android, Java. Covid figures by country from a public API, with a pie chart.
-- **[News share prediction](https://github.com/DaStranger06/Final_Assignment-)**: Python notebook. Linear regression against a random forest, guessing how often an article gets shared.
+- **[covid-tracker](https://github.com/DaStranger06/covid-tracker)**: Android, Java. Covid figures by country from a public API, with a pie chart.
+- **[android-2021](https://github.com/DaStranger06/android-2021)**: the other 24 small apps I learned on, one idea each.
+- **[news-share-prediction](https://github.com/DaStranger06/news-share-prediction)**: a Python notebook on whether you can guess how often an article gets shared. Barely, it turns out.
 
 ### Say hello
 
