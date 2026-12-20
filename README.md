@@ -28,6 +28,12 @@ Python (pandas, matplotlib) for the cleaning and analysis, and a hand-built Java
 | [android-2021](https://github.com/DaStranger06/android-2021) | 24 small Android apps in Java, written while learning. |
 | [A red canyon you can fly through](https://dastranger06.github.io/) | A browser toy: an inked 3D canyon rendered with a shader, then made playable. |
 
+## My year, as a city
+
+<img src="assets/skyline.svg" width="100%" alt="My GitHub contributions for the last year drawn as a city at night: one building per week, one lit window per day with commits">
+
+Redrawn every night by a [GitHub Action](.github/workflows/skyline.yml) from my contribution data. The moon matches the real one.
+
 ## Experience
 
 - **Technical support engineer, Synergy Bangladesh.** Supported international clients, led a small team, and won the Synergy Quality Star Award 2024.
