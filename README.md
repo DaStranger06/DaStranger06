@@ -2,7 +2,7 @@
 
 MSc Data Science student at Kingston University, London. Before that I was a technical support engineer for international clients. I'm looking for a **2027-28 placement in data analytics or business intelligence**.
 
-[LinkedIn](https://www.linkedin.com/in/sazzad-hossain-006) · [sazzadhossainsiam99@gmail.com](mailto:sazzadhossainsiam99@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/sazzad-hossain-006) · [sazzadhsiam06@gmail.com](mailto:sazzadhsiam06@gmail.com)
 
 ## Featured: what testing did to the Covid numbers
 
