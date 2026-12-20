@@ -6,7 +6,7 @@ MSc Data Science student at Kingston University, London. Before that I was a tec
 
 ## Featured: what testing did to the Covid numbers
 
-<a href="https://dastranger06.github.io/covid-tracker/"><img src="https://raw.githubusercontent.com/DaStranger06/covid-tracker/main/analysis/charts/tests_vs_cases.png" width="100%" alt="Scatter chart of 152 countries: tests per person against reported cases per person, on log scales, rising together"></a>
+<a href="https://dastranger06.github.io/covid-tracker/"><img src="https://raw.githubusercontent.com/DaStranger06/covid-tracker/HEAD/analysis/charts/tests_vs_cases.png" width="100%" alt="Scatter chart of 152 countries: tests per person against reported cases per person, on log scales, rising together"></a>
 
 Bangladesh ran one Covid test for every 11 people. The UK ran 7.6 for every person and reported 30 times more cases per person. Across 152 countries, testing and reported cases move together (r = 0.92 on a log scale), so a low case count was often a sign of low testing, not a small outbreak.
 
