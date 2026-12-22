@@ -8,7 +8,7 @@ MSc Data Science student at Kingston University, London. Before that I was a tec
 
 <a href="https://dastranger06.github.io/plainworld/"><img src="assets/sekai.jpg" width="100%" alt="The Sekai homepage: a night landscape with a Carl Sagan quote, the 世界 mark and a 'Strange but true' card"></a>
 
-**[Sekai](https://dastranger06.github.io/plainworld/)** explains world news in plain English and pairs every story with [beginner guides](https://dastranger06.github.io/plainworld/basics/) to the basics behind it, from encryption to tying a knot. It also has a [daily arcade](https://dastranger06.github.io/plainworld/games/) and a [late-night jazz café](https://dastranger06.github.io/plainworld/hangout/). An Astro site, built with Claude and updated as I go. [Code](https://github.com/DaStranger06/plainworld)
+**[Sekai](https://dastranger06.github.io/plainworld/)** explains world news in plain English and pairs every story with [beginner guides](https://dastranger06.github.io/plainworld/basics/) to the basics behind it, from encryption to tying a knot. It also has a [daily arcade](https://dastranger06.github.io/plainworld/games/) and a [late-night jazz café](https://dastranger06.github.io/plainworld/hangout/). An Astro site, built and updated with Claude. An [automated check](https://github.com/DaStranger06/plainworld/blob/main/scripts/validate-content.mjs) blocks any story that cites fewer than two publishers. [Code](https://github.com/DaStranger06/plainworld)
 
 ## Featured data project: what testing did to the Covid numbers
 
