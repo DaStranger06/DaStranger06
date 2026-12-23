@@ -18,7 +18,7 @@ Bangladesh ran one Covid test for every 11 people. The UK ran 7.6 for every pers
 
 **[Open the interactive dashboard](https://dastranger06.github.io/covid-tracker/)** · [Code and method](https://github.com/DaStranger06/covid-tracker)
 
-Python (pandas, matplotlib) for the cleaning and analysis, and a hand-built JavaScript and SVG dashboard you can search, hover and replay.
+Python (pandas, matplotlib) for the cleaning and analysis, and a JavaScript and SVG dashboard, with no chart library, that you can search, hover and replay. Built with help from Claude.
 
 ## Other work
 
